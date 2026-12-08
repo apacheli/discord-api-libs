@@ -221,7 +221,7 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 - [droff](https://github.com/tim-smart/droff) - Simple Discord client powered by RxJS and Axios
 - [framework](https://github.com/sapphiredev/framework) - Discord bot framework built on top of discord.js for advanced and amazing bots.
 - [harmony](https://github.com/harmonyland/harmony) - An easy to use Discord API Library for Deno.
-- [seyfert](https://github.com/tiramisulabs/seyfert) - the black magic Discord framework 🧙‍♂️
+- [seyfert](https://github.com/tiramisulabs/seyfert) - 🧙‍♂️ TypeScript framework for Discord bots: typed commands, configurable cache, sharding across workers and plugins. Node.js and Bun.
 - [skycord](https://github.com/skycord/skycord) - 
 - [slash-create](https://github.com/Snazzah/slash-create) - 🗡️ Creator and handler for Discord's slash commands
 - [voice](https://github.com/discordjs/voice) **(archived)** - Implementation of the Discord Voice API for discord.js and other JS/TS libraries
