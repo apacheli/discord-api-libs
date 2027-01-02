@@ -2,12 +2,15 @@ import { readFile, writeFile } from "node:fs/promises";
 
 console.log("Generating list...");
 
-const [languages, libraries, resources] = await Promise.all([
+const [languages, libraries, resources, ai] = await Promise.all([
   "languages",
   "libraries",
   "resources",
+  "ai",
 ]
   .map((f) => readFile(`data/${f}.json`, "utf8").then(JSON.parse)));
+
+const aiLibraries = new Set(ai.map((url) => url.toLowerCase()));
 
 let s =`# Discord API Libraries 🚀
 
@@ -36,6 +39,9 @@ for (const language in languages) {
     s += `- [${lib.name}](${lib.url})`;
     if (lib.archived) {
       s += ` **(archived)**`;
+    }
+    if (aiLibraries.has(lib.url.toLowerCase())) {
+      s += ` **(AI-generated)**`;
     }
     s += ` - ${lib.description}\n`;
   }

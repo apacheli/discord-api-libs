@@ -27,6 +27,19 @@ requirements that all libraries on this list must satisfy:
 > **Note**: `data/languages.json` and `data/libraries.json` are generated files,
 > so you don't have to touch them.
 
+### AI Policy
+
+Libraries that are generated or substantially assisted by AI/LLMs are welcome on
+this list, but they must be disclosed:
+
+- Say so in your pull request when you add the library.
+- Disclosed libraries are labeled with **(AI-generated)** in the list, which is
+  tracked in [`data/ai.json`](data/ai.json). Maintainers update that file, so you
+  do not have to touch it.
+
+Libraries that were not disclosed may be labeled or removed at the maintainers'
+discretion.
+
 ## Resources
 
 For resources, you can edit [`data/resources.json`](data/resources.json). If
